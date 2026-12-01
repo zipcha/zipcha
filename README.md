@@ -13,4 +13,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<img alt="newjeans is five" src="https://github.com/user-attachments/assets/acdab767-06ae-4ac4-a0ea-9144f8886af7" width="100%"/>
+<img alt="heartgold" src="https://github.com/user-attachments/assets/431b8446-925d-4222-850a-1d98a390a381" width="100%"/>
