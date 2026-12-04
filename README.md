@@ -12,5 +12,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-<img alt="heartgold" src="https://github.com/user-attachments/assets/431b8446-925d-4222-850a-1d98a390a381" width="100%"/>
+<img alt="다운로드" src="https://github.com/user-attachments/assets/431ee370-afd7-468d-a8ab-cdf1ccd2270b" width="100%"/>
